@@ -9,5 +9,6 @@ This repository documents my hands-on preparation for the Microsoft Azure Admini
 | [Lab 1: Manage Microsoft Entra ID Identities](labs/lab-01-manage-entra-identities.md) | Identity and access management | Internal users, guest users, security groups, and group membership |
 | [Lab 2: Manage Subscriptions, RBAC, and Azure Policy](labs/lab-02-manage-subscriptions-rbac-policy.md) | Access control and governance | Management groups, built-in and custom RBAC roles, tags, Azure Policy, remediation, and resource locks |
 | [Lab 3: Manage Azure Resources with ARM Templates and Bicep](labs/lab-03-manage-resources-arm-templates.md) | Infrastructure as code and deployment automation | ARM templates, parameter files, deployment history, Azure PowerShell, Azure CLI, and Bicep |
+| [Lab 4: Implement Virtual Networking](labs/lab-04-implement-virtual-networking.md) | Azure network design, security, and name resolution | VNets, subnets, CIDR planning, ARM templates, NSGs, ASGs, public DNS, and private DNS |
 
 More labs will be added as I continue through the AZ-104 objectives.
