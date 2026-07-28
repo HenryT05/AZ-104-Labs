@@ -11,5 +11,6 @@ This repository documents my hands-on preparation for the Microsoft Azure Admini
 | [Lab 3: Manage Azure Resources with ARM Templates and Bicep](labs/lab-03-manage-resources-arm-templates.md) | Infrastructure as code and deployment automation | ARM templates, parameter files, deployment history, Azure PowerShell, Azure CLI, and Bicep |
 | [Lab 4: Implement Virtual Networking](labs/lab-04-implement-virtual-networking.md) | Azure network design, security, and name resolution | VNets, subnets, CIDR planning, ARM templates, NSGs, ASGs, public DNS, and private DNS |
 | [Lab 5: Implement Intersite Connectivity](labs/lab-05-implement-intersite-connectivity.md) | Connectivity and traffic routing between Azure networks | VNet peering, Network Watcher, connection testing, route tables, user-defined routes, and virtual appliances |
+| [Lab 6: Implement Network Traffic Management](labs/lab-06-implement-network-traffic-management.md) | Layer 4 load balancing and Layer 7 application routing | Standard Load Balancer, frontend IPs, backend pools, health probes, Application Gateway, listeners, and path-based routing |
 
 More labs will be added as I continue through the AZ-104 objectives.
