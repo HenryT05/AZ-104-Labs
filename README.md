@@ -13,5 +13,6 @@ This repository documents my hands-on preparation for the Microsoft Azure Admini
 | [Lab 5: Implement Intersite Connectivity](labs/lab-05-implement-intersite-connectivity.md) | Connectivity and traffic routing between Azure networks | VNet peering, Network Watcher, connection testing, route tables, user-defined routes, and virtual appliances |
 | [Lab 6: Implement Network Traffic Management](labs/lab-06-implement-network-traffic-management.md) | Layer 4 load balancing and Layer 7 application routing | Standard Load Balancer, frontend IPs, backend pools, health probes, Application Gateway, listeners, and path-based routing |
 | [Lab 7: Manage Azure Storage](labs/lab-07-manage-azure-storage.md) | Secure, resilient, and cost-aware cloud storage | Storage accounts, RA-GRS, lifecycle rules, Blob Storage, immutable retention, RBAC, user delegation SAS, Azure Files, storage firewalls, and service endpoints |
+| [Lab 8: Manage Virtual Machines](labs/lab-08-manage-virtual-machines.md) | Resilient and scalable Azure compute | Availability zones, VM sizing, managed disks, Virtual Machine Scale Sets, load balancing, NSGs, and metric-based autoscaling |
 
 More labs will be added as I continue through the AZ-104 objectives.
