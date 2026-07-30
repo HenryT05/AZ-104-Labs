@@ -96,32 +96,6 @@ The easiest way for me to remember the difference is:
 
 If I only needed to run one container quickly, I would choose ACI. If the application needed automatic scaling, safer deployments, or multiple services, I would choose Azure Container Apps.
 
-## Real-world administrator perspective
-
-In a real environment, I would make a few changes before using either deployment in production:
-
-- Store the container image in Azure Container Registry instead of relying on a public image.
-- Use a managed identity instead of saving usernames, passwords, or registry credentials.
-- Use HTTPS and limit public access when the application does not need to be open to everyone.
-- Send logs and metrics to Azure Monitor and create alerts for failures.
-- Deploy the resources with Bicep or Terraform so the setup can be repeated.
-- Configure scaling rules and health checks based on the needs of the application.
-
-I would also make sure that important data is stored outside the container. Containers can be replaced or restarted, so the application should not depend on files stored only inside the container.
-
-## AZ-104 exam notes
-
-- A **container image** is the packaged application. A **container** is a running copy of that image.
-- Azure Container Instances can run Linux or Windows containers without a VM.
-- ACI can provide a public IP address and FQDN for a container group.
-- ACI restart policies include `Always`, `OnFailure`, and `Never`.
-- A Container Apps **environment** can contain multiple container apps.
-- A **revision** is a version of a container app.
-- A **replica** is a running instance of a revision.
-- Container Apps ingress controls how traffic reaches the application.
-- Azure Container Apps can scale based on HTTP traffic, CPU, memory, and supported events.
-- Choose ACI for simple container execution and Container Apps for a managed application platform.
-
 ## Cleanup
 
 Both labs used the `az104-rg9` resource group. After finishing the project, I deleted the resource group to avoid unnecessary charges.
