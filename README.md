@@ -14,6 +14,6 @@ This repository documents my hands-on preparation for the Microsoft Azure Admini
 | [Lab 6: Implement Network Traffic Management](labs/lab-06-implement-network-traffic-management.md) | Layer 4 load balancing and Layer 7 application routing | Standard Load Balancer, frontend IPs, backend pools, health probes, Application Gateway, listeners, and path-based routing |
 | [Lab 7: Manage Azure Storage](labs/lab-07-manage-azure-storage.md) | Secure, resilient, and cost-aware cloud storage | Storage accounts, RA-GRS, lifecycle rules, Blob Storage, immutable retention, RBAC, user delegation SAS, Azure Files, storage firewalls, and service endpoints |
 | [Lab 8: Manage Virtual Machines](labs/lab-08-manage-virtual-machines.md) | Resilient and scalable Azure compute | Availability zones, VM sizing, managed disks, Virtual Machine Scale Sets, load balancing, NSGs, and metric-based autoscaling |
-| [Lab 9: Deploy Serverless Containers with ACI and Azure Container Apps](labs/lab-09-deploy-serverless-containers.md) | Serverless containers and managed PaaS compute | Container images, ACI, container groups, DNS and FQDNs, Container Apps environments, ingress, revisions, replicas, autoscaling, and service selection |
+| [Lab 9: Azure Container Instances and Container Apps](labs/lab-09-deploy-serverless-containers.md) | Running containers without managing virtual machines | Container images, ACI, public DNS, Container Apps environments, ingress, revisions, replicas, and service selection |
 
 More labs will be added as I continue through the AZ-104 objectives.
