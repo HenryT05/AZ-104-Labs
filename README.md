@@ -16,5 +16,6 @@ This repository documents my hands-on preparation for the Microsoft Azure Admini
 | [Lab 8: Manage Virtual Machines](labs/lab-08-manage-virtual-machines.md) | Resilient and scalable Azure compute | Availability zones, VM sizing, managed disks, Virtual Machine Scale Sets, load balancing, NSGs, and metric-based autoscaling |
 | [Lab 9: Azure Container Instances and Container Apps](labs/lab-09-deploy-serverless-containers.md) | Running containers without managing virtual machines | Container images, ACI, public DNS, Container Apps environments, ingress, revisions, replicas, and service selection |
 | [Lab 10: Implement Data Protection](labs/lab-10-implement-data-protection.md) | Backup, recovery, monitoring, and disaster recovery | Recovery Services vaults, VM backup policies, recovery points, diagnostic settings, and Azure Site Recovery |
+| [Lab 11: Implement Monitoring](labs/lab-11-implement-monitoring.md) | Monitoring infrastructure changes and notifying operations | VM Insights, activity-log alerts, action groups, alert testing, and alert processing rules |
 
 More labs will be added as I continue through the AZ-104 objectives.
